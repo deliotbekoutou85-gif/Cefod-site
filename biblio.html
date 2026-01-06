@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque | CEFOD CBS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .book-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-blue-800">CEFOD</a>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-wide">
+                    <a href="index.html" class="hover:text-blue-600 transition">Accueil</a>
+                    <a href="#" class="hover:text-blue-600 transition">Institution</a>
+                    <a href="forma.html" class="hover:text-blue-600 transition">Formation</a>
+                    <a href="biblio.html" class="text-blue-600 border-b-2 border-blue-600">Bibliothèque</a>
+                    <a href="publi.html" class="hover:text-blue-600 transition">Publications</a>
+                </div>
+                <button class="bg-blue-800 text-white px-5 py-2 rounded shadow hover:bg-blue-900 transition text-sm font-semibold">ESPACE ABONNÉ</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-slate-800 py-16 text-white bg-[url('https://www.transparenttextures.com/patterns/black-linen.png')]">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold mb-6">Rechercher dans notre fonds documentaire</h1>
+            <div class="relative max-w-2xl mx-auto">
+                <input type="text" placeholder="Titre, auteur, mot-clé (ex: Histoire du Tchad)..." 
+                    class="w-full pl-5 pr-16 py-4 rounded-full text-gray-800 text-lg shadow-xl focus:ring-4 focus:ring-blue-500 outline-none">
+                <button class="absolute right-2 top-2 bg-blue-600 p-3 rounded-full hover:bg-blue-700 transition">
+                    <i class="fas fa-search text-white px-2"></i>
+                </button>
+            </div>
+            <p class="mt-4 text-slate-300 text-sm">Accès à plus de 40 000 ouvrages et archives nationales.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        <div class="flex flex-col lg:flex-row gap-12">
+            
+            <aside class="w-full lg:w-64 flex-shrink-0">
+                <h2 class="font-bold text-lg mb-4 border-b pb-2">Catégories</h2>
+                <ul class="space-y-3 text-gray-600 text-sm">
+                    <li><label class="flex items-center gap-2 cursor-pointer hover:text-blue-600"><input type="checkbox" class="rounded text-blue-600"> Droit et Sciences Politiques</label></li>
+                    <li><label class="flex items-center gap-2 cursor-pointer hover:text-blue-600"><input type="checkbox" class="rounded text-blue-600"> Économie et Développement</label></li>
+                    <li><label class="flex items-center gap-2 cursor-pointer hover:text-blue-600"><input type="checkbox" class="rounded text-blue-600"> Sociologie et Histoire</label></li>
+                    <li><label class="flex items-center gap-2 cursor-pointer hover:text-blue-600"><input type="checkbox" class="rounded text-blue-600"> Littérature Tchadienne</label></li>
+                    <li><label class="flex items-center gap-2 cursor-pointer hover:text-blue-600"><input type="checkbox" class="rounded text-blue-600"> Environnement</label></li>
+                </ul>
+
+                <h2 class="font-bold text-lg mt-8 mb-4 border-b pb-2">Services</h2>
+                <div class="bg-blue-50 p-4 rounded-lg">
+                    <p class="text-xs text-blue-800 leading-relaxed italic">"La bibliothèque est ouverte du lundi au samedi de 08h00 à 18h00."</p>
+                    <button class="mt-3 w-full text-xs bg-white border border-blue-200 py-2 rounded font-semibold text-blue-800 hover:bg-blue-100 transition">S'ABONNER AU CENTRE</button>
+                </div>
+            </aside>
+
+            <section class="flex-grow">
+                <div class="flex justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold">Nouveautés</h2>
+                    <span class="text-gray-500 text-sm">124 résultats trouvés</span>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6">
+                    
+                    <div class="book-card group cursor-pointer">
+                        <div class="bg-gray-200 rounded-lg aspect-[3/4] mb-3 overflow-hidden shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400" alt="Livre" class="w-full h-full object-cover transition-transform duration-500">
+                        </div>
+                        <h4 class="font-bold text-sm leading-tight group-hover:text-blue-700 transition">Code Civil Tchadien</h4>
+                        <p class="text-xs text-gray-500 mt-1">Éditions CEFOD, 2023</p>
+                        <span class="inline-block mt-2 text-[10px] bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold uppercase">Disponible</span>
+                    </div>
+
+                    <div class="book-card group cursor-pointer">
+                        <div class="bg-gray-200 rounded-lg aspect-[3/4] mb-3 overflow-hidden shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=400" alt="Livre" class="w-full h-full object-cover transition-transform duration-500">
+                        </div>
+                        <h4 class="font-bold text-sm leading-tight group-hover:text-blue-700 transition">L'économie du Sahel</h4>
+                        <p class="text-xs text-gray-500 mt-1">Auteur : Jean-Pierre Diallo</p>
+                        <span class="inline-block mt-2 text-[10px] bg-red-100 text-red-700 px-2 py-0.5 rounded font-bold uppercase">Consultation sur place</span>
+                    </div>
+
+                    <div class="book-card group cursor-pointer">
+                        <div class="bg-gray-200 rounded-lg aspect-[3/4] mb-3 overflow-hidden shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400" alt="Livre" class="w-full h-full object-cover transition-transform duration-500">
+                        </div>
+                        <h4 class="font-bold text-sm leading-tight group-hover:text-blue-700 transition">Histoire du Tchad contemporain</h4>
+                        <p class="text-xs text-gray-500 mt-1">Archives Nationales</p>
+                        <span class="inline-block mt-2 text-[10px] bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold uppercase">Disponible</span>
+                    </div>
+
+                    <div class="book-card group cursor-pointer">
+                        <div class="bg-gray-200 rounded-lg aspect-[3/4] mb-3 overflow-hidden shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=400" alt="Livre" class="w-full h-full object-cover transition-transform duration-500">
+                        </div>
+                        <h4 class="font-bold text-sm leading-tight group-hover:text-blue-700 transition">Droit des Affaires OHADA</h4>
+                        <p class="text-xs text-gray-500 mt-1">Guide Pratique</p>
+                        <span class="inline-block mt-2 text-[10px] bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold uppercase">Disponible</span>
+                    </div>
+
+                </div>
+                
+                <div class="mt-12 flex justify-center gap-2">
+                    <button class="w-10 h-10 border rounded hover:bg-blue-600 hover:text-white transition">1</button>
+                    <button class="w-10 h-10 border rounded hover:bg-blue-600 hover:text-white transition">2</button>
+                    <button class="w-10 h-10 border rounded hover:bg-blue-600 hover:text-white transition">3</button>
+                    <button class="px-4 h-10 border rounded hover:bg-blue-600 hover:text-white transition">Suivant <i class="fas fa-chevron-right ml-1"></i></button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center text-xs">
+            <p>&copy; 2024 CEFOD Tchad - Service Bibliothèque & Documentation.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEFOD | Centre d'Étude et de Formation pour le Développement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { 
+            background: linear-gradient(rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.5)), 
+            url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-3xl font-extrabold text-blue-800 tracking-tighter">CEFOD</span>
+                </div>
+
+                <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wide">
+                    <a href="index.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Accueil</a>
+                    <a href="forma.html" class="text-gray-600 hover:text-blue-600 transition">Formation</a>
+                    <a href="biblio.html" class="text-gray-600 hover:text-blue-600 transition">Bibliothèque</a>
+                    <a href="publi.html" class="text-gray-600 hover:text-blue-600 transition">Publications</a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="inscription.html" class="hidden sm:block bg-blue-800 text-white px-6 py-2 rounded-full shadow-lg hover:bg-blue-900 transition text-sm font-bold">CONTACT</a>
+                    <button class="md:hidden text-gray-600 mobile-menu-button">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hidden mobile-menu md:hidden bg-white border-t px-4 py-4 space-y-4 shadow-lg">
+            <a href="index.html" class="block font-bold text-blue-600">Accueil</a>
+            <a href="forma.html" class="block font-medium">Formation</a>
+            <a href="biblio.html" class="block font-medium">Bibliothèque</a>
+            <a href="publi.html" class="block font-medium">Publications</a>
+            <a href="inscription.html" class="block font-medium text-blue-800">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[600px] flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-4 w-full">
+            <div class="max-w-3xl">
+                <span class="bg-blue-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-4 inline-block">Depuis 1967 au Tchad</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Produire et diffuser le savoir pour le développement.</h1>
+                <p class="text-xl mb-10 text-blue-50 opacity-90 leading-relaxed">Le CEFOD est votre partenaire privilégié pour la recherche, la formation professionnelle et l'accès à la culture citoyenne.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="biblio.html" class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition shadow-xl">Explorer la Bibliothèque</a>
+                    <a href="forma.html" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition shadow-xl">Voir les Formations</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-12 border-b">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <p class="text-4xl font-black text-blue-800">50+</p>
+                    <p class="text-gray-500 font-medium text-sm uppercase">Années d'impact</p>
+                </div>
+                <div class="p-4 border-l">
+                    <p class="text-4xl font-black text-blue-800">40k+</p>
+                    <p class="text-gray-500 font-medium text-sm uppercase">Ouvrages</p>
+                </div>
+                <div class="p-4 border-l">
+                    <p class="text-4xl font-black text-blue-800">1200</p>
+                    <p class="text-gray-500 font-medium text-sm uppercase">Stagiaires / an</p>
+                </div>
+                <div class="p-4 border-l">
+                    <p class="text-4xl font-black text-blue-800">15</p>
+                    <p class="text-gray-500 font-medium text-sm uppercase">Chercheurs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+            <div>
+                <h2 class="text-4xl font-extrabold text-gray-900">Dernières Actualités</h2>
+                <p class="text-gray-500 mt-2">Restez informé des activités du centre et du monde de la recherche.</p>
+            </div>
+            <a href="#" class="text-blue-600 font-bold hover:underline flex items-center">
+                Voir tout le fil <i class="fas fa-chevron-right ml-2 text-xs"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <article class="bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-300 overflow-hidden group">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <span class="text-orange-600 font-bold text-xs uppercase tracking-widest">Événement</span>
+                    <h3 class="text-xl font-bold mt-3 mb-4 group-hover:text-blue-800 transition">Conférence sur l'économie rurale à N'Djamena</h3>
+                    <p class="text-gray-600 text-sm mb-6">Le CEFOD a accueilli les experts du développement pour débattre des nouveaux enjeux...</p>
+                    <a href="#" class="text-blue-800 font-bold text-sm inline-flex items-center">Lire la suite <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition"></i></a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-300 overflow-hidden group">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <span class="text-green-600 font-bold text-xs uppercase tracking-widest">Publication</span>
+                    <h3 class="text-xl font-bold mt-3 mb-4 group-hover:text-blue-800 transition">Nouveau numéro : Tchad et Culture</h3>
+                    <p class="text-gray-600 text-sm mb-6">Découvrez le dossier spécial sur l'éducation de base en zone sahélienne dans ce numéro...</p>
+                    <a href="publi.html" class="text-blue-800 font-bold text-sm inline-flex items-center">Commander <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition"></i></a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-2xl shadow-sm hover:shadow-2xl transition duration-300 overflow-hidden group">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-8">
+                    <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">Formation</span>
+                    <h3 class="text-xl font-bold mt-3 mb-4 group-hover:text-blue-800 transition">Inscriptions : Management de projet</h3>
+                    <p class="text-gray-600 text-sm mb-6">Une session certifiante débutera le mois prochain pour les cadres territoriaux...</p>
+                    <a href="forma.html" class="text-blue-800 font-bold text-sm inline-flex items-center">S'inscrire <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <h3 class="text-white text-3xl font-black mb-6 tracking-tighter">CEFOD</h3>
+                <p class="text-sm leading-relaxed italic">Un pilier de la connaissance au service du développement durable du Tchad depuis plus de cinq décennies.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Ressources</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="biblio.html" class="hover:text-white transition">La Bibliothèque</a></li>
+                    <li><a href="publi.html" class="hover:text-white transition">Tchad et Culture</a></li>
+                    <li><a href="forma.html" class="hover:text-white transition">Calendrier de Formation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Siège Social</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><i class="fas fa-map-marker-alt mr-2 text-blue-500"></i> Avenue Mobutu, N'Djamena</li>
+                    <li><i class="fas fa-phone mr-2 text-blue-500"></i> +235 22 52 35 34</li>
+                    <li><i class="fas fa-envelope mr-2 text-blue-500"></i> info@cefod.td</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Newsletter</h4>
+                <div class="flex">
+                    <input type="email" placeholder="Votre email" class="bg-slate-800 border-none px-4 py-3 w-full rounded-l-xl focus:ring-2 focus:ring-blue-500 outline-none text-white">
+                    <button class="bg-blue-600 text-white px-5 rounded-r-xl hover:bg-blue-700 transition">OK</button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-16 pt-8 border-t border-slate-800 text-center text-xs tracking-widest uppercase">
+            <p>&copy; 2026 CEFOD Tchad. Excellence et Savoir.</p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.querySelector(".mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>

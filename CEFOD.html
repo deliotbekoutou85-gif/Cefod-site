@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEFOD - REJOINS LE MOUVEMENT</title>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        :root {
+            --yellow: #FAFF00;
+            --pink: #FF00F5;
+            --blue: #00D1FF;
+            --green: #00FF66;
+            --black: #000000;
+            --white: #FFFFFF;
+            --shadow: 10px 10px 0px var(--black);
+        }
+
+        * {
+            margin: 0; padding: 0; box-sizing: border-box;
+            font-family: 'Arial Black', sans-serif;
+        }
+
+        body {
+            background-color: var(--yellow);
+            color: var(--black);
+            line-height: 1;
+        }
+
+        /* HEADER & MARQUEE */
+        header {
+            background: var(--white);
+            padding: 40px 20px;
+            border-bottom: 8px solid var(--black);
+            text-align: center;
+        }
+
+        .logo-cefod {
+            font-size: 5rem;
+            text-transform: uppercase;
+            -webkit-text-stroke: 2px var(--black);
+            color: var(--white);
+            text-shadow: 8px 8px 0px var(--black);
+            margin-bottom: 10px;
+        }
+
+        .marquee {
+            background: var(--black);
+            color: var(--white);
+            padding: 15px 0;
+            overflow: hidden;
+            display: flex;
+            border-bottom: 8px solid var(--black);
+        }
+
+        .marquee-content {
+            white-space: nowrap;
+            animation: scroll 20s linear infinite;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* GRID DES CLUBS */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            background: var(--black);
+            color: var(--white);
+            display: inline-block;
+            padding: 10px 30px;
+            transform: rotate(-1deg);
+            margin-bottom: 50px;
+        }
+
+        .clubs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .club-card {
+            background: var(--white);
+            border: 6px solid var(--black);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .club-card:hover {
+            transform: translate(-5px, -5px);
+            box-shadow: 15px 15px 0px var(--black);
+        }
+
+        .club-card.sports { background: var(--blue); }
+        .club-card.musique { background: var(--pink); }
+        .club-card.danse { background: var(--green); }
+        .club-card.environnement { background: #8BC34A; }
+        .club-card.gospel { background: #FF9800; }
+
+        .club-card h3 {
+            font-size: 2rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            border-bottom: 4px solid var(--black);
+            padding-bottom: 10px;
+        }
+
+        /* FORMULAIRE D'INSCRIPTION */
+        .registration-box {
+            background: var(--white);
+            border: 8px solid var(--black);
+            padding: 50px;
+            box-shadow: 20px 20px 0px var(--black);
+            margin-top: 50px;
+        }
+
+        .form-group {
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 20px;
+            font-size: 1.2rem;
+            border: 5px solid var(--black);
+            background: #eee;
+            font-weight: bold;
+            outline: none;
+        }
+
+        input:focus {
+            background: var(--yellow);
+            box-shadow: 5px 5px 0px var(--black);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 25px;
+            font-size: 2rem;
+            background: var(--black);
+            color: var(--white);
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: var(--pink);
+            color: var(--black);
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            background: var(--black);
+            color: var(--white);
+            margin-top: 100px;
+        }
+
+        /* ANIMATIONS */
+        .reveal { opacity: 0; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-cefod">CEFOD</div>
+        <p style="font-size: 1.5rem; font-weight: bold;">INSTITUT D'EXCELLENCE</p>
+    </header>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            INSCRIPTIONS OUVERTES • REJOINS UN CLUB • SPORTS • MUSIQUE • DANSE • ENVIRONNEMENT • GOSPEL •
+            INSCRIPTIONS OUVERTES • REJOINS UN CLUB • SPORTS • MUSIQUE • DANSE • ENVIRONNEMENT • GOSPEL •
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title reveal">CHOISIS TON CLUB</h2>
+       
+        <div class="clubs-grid">
+            <div class="club-card sports reveal">
+                <h3>SPORTS</h3>
+                <p>Football, Basket, Tennis. Dépasse tes limites physiques.</p>
+            </div>
+            <div class="club-card musique reveal">
+                <h3>MUSIQUE</h3>
+                <p>Instruments, Production, Rythme. Crée le son de demain.</p>
+            </div>
+            <div class="club-card danse reveal">
+                <h3>DANSE</h3>
+                <p>Moderne, Traditionnelle, Urbaine. Exprime ton corps.</p>
+            </div>
+            <div class="club-card environnement reveal">
+                <h3>ENVIRONNEMENT</h3>
+                <p>Écologie, Action, Futur. Sauve la planète ici.</p>
+            </div>
+            <div class="club-card gospel reveal">
+                <h3>GOSPELS</h3>
+                <p>Chant choral, Spiritualité, Voix. Élève ton esprit.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title reveal" style="background: var(--pink);">INSCRIPTION RAPIDE</h2>
+
+        <div class="registration-box reveal">
+            <form id="cefodForm">
+                <div class="form-group">
+                    <label>Nom & Prénoms</label>
+                    <input type="text" placeholder="EX: JEAN DUPONT" required>
+                </div>
+                <div class="form-group">
+                    <label>Matricule</label>
+                    <input type="text" placeholder="EX: CEF2024-XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>Filière</label>
+                    <input type="text" placeholder="EX: DROIT / ÉCONOMIE / INFO" required>
+                </div>
+                <div class="form-group">
+                    <label>Club Choisi</label>
+                    <select required>
+                        <option value="">-- SÉLECTIONNE TON CLUB --</option>
+                        <option>CLUB SPORTS</option>
+                        <option>CLUB MUSIQUE</option>
+                        <option>CLUB DANSE</option>
+                        <option>CLUB ENVIRONNEMENT</option>
+                        <option>CLUB GOSPEL</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">VALIDER MON ADHÉSION !</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 CEFOD - DÉPARTEMENT VIE ÉTUDIANTE</p>
+        <p>REJOINS LE CHAOS CRÉATIF</p>
+    </footer>
+
+    <script>
+        // Animation au défilement
+        ScrollReveal().reveal('.reveal', {
+            delay: 200,
+            distance: '50px',
+            origin: 'bottom',
+            duration: 800,
+            interval: 100,
+            reset: true
+        });
+
+        // Feedback simple pour le formulaire
+        document.getElementById('cefodForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('INSCRIPTION ENREGISTRÉE ! BIENVENUE AU CEFOD !');
+        });
+    </script>
+</body>
+</html>
